@@ -44,3 +44,4 @@ Use a **1–5 Maturity Rating** during your plant audit to quantify gaps before 
 * 📖 **Source Book:** *Industry 4.0 Revolution* by Aeknath Mishra (Available on Amazon Kindle)
 * 🌐 **Organization:** [Metal Nexus Global](https://www.metalnexusglobal.com) (`@metal-nexus-global`)
 * 👤 **Author & Principal Architect:** [Aeknath Mishra](https://github.com/aeknathmishra) | [LinkedIn](https://www.linkedin.com/in/aeknath)
+* ⚙️ **Next Blueprint:** [Plant AI Agent Node Architecture (`PLANT_AI_AGENT_NODE_01`)](https://github.com/metal-nexus-global/plant-ai-agent-node-architecture)
